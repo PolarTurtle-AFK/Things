@@ -9,16 +9,18 @@ type PostCardProps = {
 export function PostCard({ post, onLike, onCopy }: PostCardProps) {
   return (
     <article className="post">
-      <h2>{post.titulo}</h2>
-      <p>{post.descripcion}</p>
-      <pre>{post.codigo}</pre>
+      <div className="post-content">
+        <h3>{post.titulo}</h3>
+        <p>{post.descripcion}</p>
+        <pre><code>{post.codigo}</code></pre>
+      </div>
 
       <div className="botones">
-        <button className="copiar" type="button" onClick={onCopy}>
-          Copiar
+        <button className="copiar" type="button" onClick={onCopy} aria-label={`Copiar código de ${post.titulo}`}>
+          <span aria-hidden="true">▣</span> Copiar código
         </button>
-        <button className="like" type="button" onClick={onLike}>
-          {post.likes} Likes
+        <button className="like" type="button" onClick={onLike} aria-label={`Dar me gusta a ${post.titulo}`}>
+          <span aria-hidden="true">♥</span> {post.likes}
         </button>
       </div>
     </article>

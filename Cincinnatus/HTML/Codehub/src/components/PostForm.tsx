@@ -26,26 +26,44 @@ export function PostForm({ onCreatePost }: PostFormProps) {
 
   return (
     <form className="campos" onSubmit={handleSubmit}>
-      <input
-        type="text"
-        value={titulo}
-        onChange={(event) => setTitulo(event.target.value)}
-        placeholder="Titulo"
-      />
+      <label>
+        <span>Título</span>
+        <input
+          type="text"
+          value={titulo}
+          onChange={(event) => setTitulo(event.target.value)}
+          placeholder="Ej. Validar un formulario en React"
+          required
+        />
+      </label>
 
-      <textarea
-        value={descripcion}
-        onChange={(event) => setDescripcion(event.target.value)}
-        placeholder="README"
-      />
+      <label>
+        <span>Descripción</span>
+        <textarea
+          value={descripcion}
+          onChange={(event) => setDescripcion(event.target.value)}
+          placeholder="¿Qué hace y cuándo resulta útil?"
+          rows={3}
+          required
+        />
+      </label>
 
-      <textarea
-        value={codigo}
-        onChange={(event) => setCodigo(event.target.value)}
-        placeholder="Codigo"
-      />
+      <label>
+        <span>Código</span>
+        <textarea
+          className="codigo-input"
+          value={codigo}
+          onChange={(event) => setCodigo(event.target.value)}
+          placeholder="Pega aquí tu fragmento de código"
+          rows={6}
+          required
+        />
+      </label>
 
-      <button type="submit">Publicar</button>
+      <div className="form-actions">
+        <p>Comparte código claro y fácil de reutilizar.</p>
+        <button className="publicar" type="submit">Publicar aporte <span aria-hidden="true">↗</span></button>
+      </div>
     </form>
   );
 }
