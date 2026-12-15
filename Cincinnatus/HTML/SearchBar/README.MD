@@ -1,5 +1,5 @@
 # TO RUN:
 ```bash
-cd Portfolio
+cd SearchBar
 npm run dev
 ```

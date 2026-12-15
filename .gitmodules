@@ -1,3 +1,7 @@
 [submodule "Cincinnatus/HTML/Codehub"]
 	path = Cincinnatus/HTML/Codehub
 	url = https://github.com/PolarTurtle-AFK/Codehub.git
+[submodule "Cincinnatus/HTML/Biblioteca-de-Archivos"]
+	path = Cincinnatus/HTML/Biblioteca-de-Archivos
+	url = https://github.com/PolarTurtle-AFK/Biblioteca-de-Archivos.git
+	branch = gh-pages
