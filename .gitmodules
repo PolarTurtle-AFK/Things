@@ -4,4 +4,6 @@
 [submodule "Cincinnatus/HTML/Biblioteca-de-Archivos"]
 	path = Cincinnatus/HTML/Biblioteca-de-Archivos
 	url = https://github.com/PolarTurtle-AFK/Biblioteca-de-Archivos.git
-	branch = gh-pages
+[submodule "Cincinnatus/PCE-Teatro"]
+	path = Cincinnatus/PCE-Teatro
+	url = https://github.com/PolarTurtle-AFK/PCE-Teatro
